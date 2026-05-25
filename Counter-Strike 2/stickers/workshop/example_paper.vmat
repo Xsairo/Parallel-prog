@@ -1,0 +1,59 @@
+// THIS FILE IS AUTO-GENERATED
+
+Layer0
+{
+	shader "csgo_weapon_sticker.vfx"
+
+	//---- Ambient Occlusion ----
+	TextureAmbientOcclusion "materials/default/default_ao.tga"
+
+	//---- Color ----
+	g_vColorTint "[1.000000 1.000000 1.000000 0.000000]"
+	TextureColor "materials/default/stickers/sticker_default_backing.psd"
+
+	//---- Fog ----
+	g_bFogEnabled "1"
+
+	//---- Lighting ----
+	TextureMetalness "materials/default/default_metal.tga"
+	TextureRoughness "materials/default/default_rough.tga"
+
+	//---- Normal Map ----
+	TextureNormal "materials/default/default_normal.tga"
+
+	//---- Sticker0 ----
+	g_bAutomaticPBRColorFittingSticker0 "1"
+	g_bClampSpectrumVSticker0 "1"
+	g_bGlitterSticker0 "0"
+	g_bHolographicSticker0 "0"
+	g_bLegacyTintMultiplySticker0 "0"
+	g_bMetallicSticker0 "0"
+	g_bPaperBackingSticker0 "1"
+	g_bSticker0WearPreview "0"
+	g_flColorBoostSticker0 "1.000"
+	g_flGlitterScaleSticker0 "1.000"
+	g_flSfxColorBoostSticker0 "1.000"
+	g_flSticker0Wear "0.000"
+	g_flTintSaturateSticker0 "1.000"
+	g_fWearScratchesSticker0 "0.600"
+	g_vColorTintSticker0 "[1.000000 1.000000 1.000000 0.000000]"
+	g_vWearBiasSticker0 "[0.540 -0.860]"
+	TextureColorSticker0 "items/assets/stickers/workshop/example_paper.tga"
+	TextureGlitterMaskSticker0 "materials/default/stickers/default_glittermask.tga"
+	TextureGlitterNormalMaskSticker0 "materials/default/stickers/squares_glitter_mask.tga"
+	TextureGlitterNormalSticker0 "materials/default/stickers/squares_glitter_normal.tga"
+	TextureHoloMaskSticker0 "materials/default/stickers/default_holomask.tga"
+	TextureHoloSpectrumSticker0 "materials/default/stickers/default_holospectrum.tga"
+	TextureNormalSticker0 "materials/default/default_normal.tga"
+	TextureRoughnessSticker0 "materials/default/stickers/default_rough.tga"
+	TextureWearMaskSticker0 "items/assets/stickers/workshop/example_paper_wearmask.tga"
+
+	//---- Texture Address Mode ----
+	g_nTextureAddressModeU "0"
+	g_nTextureAddressModeV "0"
+
+
+	VariableState
+	{
+	}
+}
